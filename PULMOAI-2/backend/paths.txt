@@ -1,0 +1,2 @@
+﻿C:\Users\K Sai Mahi vardhan\AppData\Local\Programs\Python\Python311\python.exe
+C:\Users\K Sai Mahi vardhan\AppData\Local\Programs\Python\Python311\Lib\venv\scripts\nt\python.exe
